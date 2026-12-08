@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { CTASection, ServicesCards, ServiceAreasGrid } from '@/components/Shared'
+import { CTASection, ServicesCards } from '@/components/Shared'
 import GallerySlideshow from '@/components/GallerySlideshow'
 import ReviewsCarousel from '@/components/ReviewsCarousel'
 
@@ -174,13 +174,6 @@ export default function Home() {
               <p>Most installations completed in 2-3 hours with same-week scheduling available.</p>
             </div>
           </div>
-        </div>
-      </section>
-
-      <section className="section section-alt">
-        <div className="container">
-          <h2 className="section-title">Service Areas</h2>
-          <ServiceAreasGrid />
         </div>
       </section>
 
