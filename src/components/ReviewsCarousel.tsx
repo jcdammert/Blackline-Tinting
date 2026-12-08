@@ -7,13 +7,15 @@ export default function ReviewsCarousel() {
         src="https://reputationhub.site/reputation/assets/review-widget.js"
         strategy="afterInteractive"
       />
-      <iframe
-        className="lc_reviews_widget"
-        src="https://reputationhub.site/reputation/widgets/review_widget/WW2K840JVLSOPOTKsMfb?widgetId=69fa6ef19e78725069eab04d"
-        frameBorder={0}
-        scrolling="no"
-        style={{ minWidth: '100%', width: '100%', border: 'none' }}
-      />
+      <div className="container">
+        <iframe
+          className="lc_reviews_widget"
+          src="https://reputationhub.site/reputation/widgets/review_widget/WW2K840JVLSOPOTKsMfb?widgetId=69fa6ef19e78725069eab04d"
+          frameBorder={0}
+          scrolling="no"
+          style={{ minWidth: '100%', width: '100%', border: 'none' }}
+        />
+      </div>
     </section>
   )
 }
